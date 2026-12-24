@@ -7,8 +7,8 @@
 <title>The Dark Treasure of Aso</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:none}
-html,body{height:100%;background:#101828;font:bold 14px/1.35 ui-monospace,Menlo,Consolas,monospace;color:#203040;overflow:hidden}
-#app{display:flex;flex-direction:column;height:100%;height:100dvh;max-width:480px;margin:auto}
+:root{height:100%;height:100dvh;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)!important;padding-bottom:0!important}body{height:100%}html,body{background:#101828;font:bold 14px/1.35 ui-monospace,Menlo,Consolas,monospace;color:#203040;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100%;max-width:480px;margin:auto}
 #goal{background:#203a70;color:#fff;padding:8px 10px;font-size:13px;white-space:pre-line;border-bottom:3px solid #f8c030}
 #view{flex:1;position:relative;min-height:0;overflow:hidden}
 canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
@@ -46,7 +46,7 @@ button{font:inherit;cursor:pointer;color:#1b1d3a;-webkit-text-fill-color:current
 #fade{position:fixed;inset:0;background:#080c18;opacity:0;pointer-events:none;z-index:5}
 #title{position:fixed;inset:0;z-index:6;display:none;background:#101838}
 #tc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
-#tb{position:relative;margin:auto;width:100%;max-width:400px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:9px;padding:20px 22px calc(26px + env(safe-area-inset-bottom));overflow-y:auto}
+#tb{position:relative;margin:auto;width:100%;max-width:400px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:9px;padding:calc(20px + env(safe-area-inset-top,0px)) 22px calc(26px + env(safe-area-inset-bottom));overflow-y:auto}
 #tb h1{font-size:34px;line-height:1.05;color:#f8d860;text-shadow:3px 3px 0 #401030;text-align:center;margin-bottom:auto;margin-top:6px}
 #tb .t{color:#fff;text-align:center;font-size:18px;margin-bottom:auto;text-shadow:2px 2px 0 #000}
 #tb button{color:#203040;padding:11px}
@@ -219,5 +219,5 @@ button.box:active{border-image:var(--tasG)!important;transform:none!important;pa
 <div id="ab"><button id="a">A</button><button id="bb">B</button></div></div>
 </div>
 <div id="fade"></div><div id="title"></div>
-<script src="gioco-28ac84e12a.js"></script>
+<script src="gioco-e085066bf6.js"></script>
 </body></html>
