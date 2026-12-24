@@ -1,5 +1,5 @@
 // gioca anche senza rete; la pagina si aggiorna da sola quando c'e' una versione nuova. I salvataggi non passano di qui.
-const V='aso-572ca261f8-beec55',F=['./','gioco-572ca261f8.js','manifest.webmanifest','icona-192.png','icona-180.png','icona-512.png'];
+const V='aso-4122ed48ec-2270e3',F=['./','gioco-4122ed48ec.js','manifest.webmanifest','icona-192.png','icona-180.png','icona-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('aso-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!='GET'||new URL(r.url).origin!=location.origin)return;
