@@ -28,7 +28,7 @@ button{font:inherit;cursor:pointer;color:#1b1d3a;-webkit-text-fill-color:current
 #a.ready{box-shadow:0 0 0 4px #fff,0 0 16px 6px #f8e060}
 #go button{padding:9px;color:#203040}
 #go{overflow-y:auto}
-#side{display:flex;flex-direction:column;gap:7px}#side #quest{position:relative;font-size:12px;letter-spacing:-.4px}#quest::after{content:attr(data-n);position:absolute;right:-9px;top:-9px;min-width:20px;height:20px;line-height:20px;border-radius:10px;background:#f8c030;color:#402000;font-size:12px}
+#side{display:flex;flex-direction:column;gap:7px}#side #quest{position:relative;font-size:12px;letter-spacing:-.4px}#quest[data-n="0"]::after{display:none!important}#quest::after{content:attr(data-n);position:absolute;right:-9px;top:-9px;min-width:20px;height:20px;line-height:20px;border-radius:10px;background:#f8c030;color:#402000;font-size:12px}
 .mis{text-align:left;color:#203040;flex:none;display:flex;flex-direction:column;gap:6px;font-size:14px}.mis.on{background:#fff6d0;border-color:#c88810}.m0{font-size:12px;color:#506080}.m1{font-size:16px;font-weight:bold}.m3{color:#2858a8}.bar{height:10px;border:2px solid #203040;border-radius:6px;overflow:hidden;background:#dde}.bar i{display:block;height:100%;background:#38a858}
 #joy::before{content:'';position:absolute;inset:0;border-radius:50%;opacity:0;transform:rotate(var(--a,0rad));background:linear-gradient(#f8c030,#f8c030) calc(100% - 4px) 50%/7px 26px no-repeat}#joy.va::before{opacity:1}
 #goal{cursor:pointer}#side button{width:92px;min-height:46px;padding:10px 0;font-size:13px;white-space:nowrap}
@@ -227,7 +227,7 @@ button.box:active{border-image:var(--tasG)!important;transform:none!important;pa
 <div id="ab"><button id="a">A</button><button id="bb">B</button></div></div>
 </div>
 <div id="fade"></div><div id="title"></div>
-<script src="gioco-ccb73900b2.js"></script>
+<script src="gioco-9043667e43.js"></script>
 </body></html>
 
 </body></html>
